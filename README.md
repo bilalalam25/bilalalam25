@@ -21,7 +21,7 @@ Currently seeking entry-level opportunities in Network Engineering, NOC Operatio
 | Network Security | ACLs, SSH, Port Security, DHCP Snooping, DAI |
 | Network Fundamentals | TCP/IP, IPv4, IPv6, Subnetting, VLSM |
 | Tools | Cisco Packet Tracer, Cisco IOS |
-| Additional Skills | Python, SQL, Data Analytics |
+| Additional Skills | Python, Linux |
 
 ## Featured Project
 
